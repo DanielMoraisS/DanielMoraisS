@@ -29,7 +29,7 @@ Open to new opportunities and connections in the technology field! 🚀
   ## 🚀 About me
 - 🔭 Always exploring new projects and technologies
 - 🌱 Constantly learning
-- 💬 Feel free to contact [me](https://wa.me/5527997020958)!
+- 💬 Feel free to contact [me](https://wa.me/5527981071634)!
 
 </div>
 <a href="https://instagram.com/daniel.morais21" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
