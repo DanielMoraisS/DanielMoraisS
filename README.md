@@ -34,7 +34,7 @@ Open to new opportunities and connections in the technology field! 🚀
 </div>
 <a href="https://instagram.com/daniel.morais21" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
 <a href = "mailto:danielmoraishn@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-<a href="https://www.linkedin.com/in/daniel-morais-simore-a7696739b" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
+<a href="ww.linkedin.com/in/daniel-morais-simore-a7696739b"" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
 </div>
 
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=DanielMoraisS.DanielMoraisS)
